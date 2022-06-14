@@ -1,1 +1,1 @@
-[Matrix](https://github.com/ed-hsuran/Problem_solution/wiki/Matrix)
+[Matrix](https://github.com/ed-hsuran/Problem_solution/wiki/Matrix) 矩陣乘法/快速冪
