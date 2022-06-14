@@ -1,7 +1,11 @@
-[**Standard Template Library**](https://github.com/ed-hsuran/Problem_solution/wiki/STL) 標準模板庫
+**Standard Template Library**
+
+[STL](https://github.com/ed-hsuran/Problem_solution/wiki/STL) 標準模板庫
 
 **Hand-Made**
 
 [Segment_Tree](https://github.com/ed-hsuran/Problem_solution/wiki/Segment_Tree) 線段樹
 
-[**Policy-Based Data Structure**]() 平板電視庫
+**Policy-Based Data Structure**
+
+[PBDS]() 平板電視庫
