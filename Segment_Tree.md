@@ -1,7 +1,7 @@
 #### 自編資源區
 教材文本
 
-代碼實現
+代碼檔案集
 [傳送門](https://github.com/ed-hsuran/Data_structure/tree/main/Segment_Tree)
 ***
 #### 題目
