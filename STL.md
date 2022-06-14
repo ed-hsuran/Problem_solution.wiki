@@ -1,8 +1,8 @@
 #### 自編資源區
 教材文本
 
-代碼實現
-[Stack 傳送門](https://github.com/ed-hsuran/Data_structure/tree/main/Stack)
+代碼檔案集
+[Stack傳送門](https://github.com/ed-hsuran/Data_structure/tree/main/Stack)
 ***
 #### 題目
 TIOJ 1807 簡單圖判定
