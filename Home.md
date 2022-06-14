@@ -1,11 +1,17 @@
 ### 自編資源
 **我的Github:** 
 
-[演算法集](https://github.com/ed-hsuran/Algorithm/wiki) --> 大事化小，小事化少
+[演算法Wiki](https://github.com/ed-hsuran/Algorithm/wiki) --> 大事化小，小事化少
 
-[資料結構](https://github.com/ed-hsuran/Data_structure/wiki) --> 工欲善其事，必先利其器
+--> [題解Hashtag](https://github.com/ed-hsuran/Problem_solution/wiki/%23Algorithm)
 
-[其他操作](https://github.com/ed-hsuran/Classic_operation/wiki) --> 酷酷的奇技淫巧
+[資料結構Wiki](https://github.com/ed-hsuran/Data_structure/wiki) --> 工欲善其事，必先利其器
+
+--> [題解Hashtag](https://github.com/ed-hsuran/Problem_solution/wiki/%23Data_structure)
+
+[一般操作Wiki](https://github.com/ed-hsuran/Classic_operation/wiki) --> 酷酷的奇技淫巧
+
+--> [題解Hashtag](https://github.com/ed-hsuran/Problem_solution/wiki/%23Classic_operation)
 
 程式碼在Repository喔，然後介紹放在Wiki...我會盡量貼傳送門
 
