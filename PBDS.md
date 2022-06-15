@@ -6,7 +6,7 @@
 ***
 #### 題目
 
-Zerojudge.CCHS a186 爬樓梯Stair
+Zerojudge.CCHS a104 別傻了！你沒有魔力！
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a104)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a104.cpp)
