@@ -12,4 +12,4 @@ Zerojudge.CCHS a104 別傻了！你沒有魔力！
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a104.cpp)
 ***
 #### 參考資料
-[Chanis的博客。2018.8.7。比STL還STL? -- 平板電視。](https://www.luogu.com.cn/blog/Chanis/gnu-pbds)
+[Chanis的博客。2018/8/7。比STL還STL? -- 平板電視。](https://www.luogu.com.cn/blog/Chanis/gnu-pbds)
