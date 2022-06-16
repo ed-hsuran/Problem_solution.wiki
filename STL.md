@@ -14,3 +14,6 @@ Zerojudge.CCHS a186 爬樓梯Stair
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a186)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a186%20ver.1.cpp)
+***
+#### 參考資料
+[hansonyu123。2016/9/7。好用的 C++ 內建資料結構。刊登於建國中學--TIOJ INFOR Online Judge。概論、C++ 技巧以及簡單演算法技巧(5~15)。](https://tioj.ck.tp.edu.tw/uploads/attachment/5/12/1_2.pdf)
