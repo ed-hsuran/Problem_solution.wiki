@@ -19,3 +19,6 @@ Zerojudge d799 區間求和
 
 [題目](https://zerojudge.tw/ShowProblem?problemid=d799)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge/d799.cpp)
+***
+#### 參考資料
+[蛋餅的競程隨筆。2019/12/7。Iterative-SegementTree。](https://omeletwithoutegg.github.io/2019/12/07/Iterative-SegmentTree/)
