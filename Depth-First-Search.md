@@ -9,3 +9,6 @@ TIOJ 1084 一筆畫問題
 
 [題目](https://tioj.ck.tp.edu.tw/problems/1084)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/TIOJ/1084.cpp)
+***
+#### 參考資料
+[【題解】TIOJ 1084 . 一筆畫問題。Yui Huang 演算法學習筆記。2022/6/6。](https://yuihuang.com/tioj-1084/)
