@@ -12,4 +12,4 @@ Zerojudge.CCHS a142 C n取k
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a142.cpp)
 ***
 #### 參考資料
-[阿新 程式人生。2018.12.24。除法取模逆元，擴充套件歐幾里得，費馬小定理[數學]。](https://www.796t.com/content/1545603518.html)
+[阿新 程式人生。2018/12/24。除法取模逆元，擴充套件歐幾里得，費馬小定理[數學]。](https://www.796t.com/content/1545603518.html)
