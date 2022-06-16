@@ -10,3 +10,6 @@ Zerojudge.CCHS a142 C n取k
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a142)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a142.cpp)
+
+####參考資料
+[除法取模逆元，擴充套件歐幾里得，費馬小定理[數學]。程式人生。2022.6.15](https://www.796t.com/content/1545603518.html)
