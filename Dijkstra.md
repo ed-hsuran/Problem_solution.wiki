@@ -27,6 +27,6 @@ Zerojudge.CCHS a212 星際快遞二
 [題解2](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a212%20%20ver.2.cpp)
 
 #### 參考資料
-[戴克斯特拉算法。維基百科。2022/5/25。](https://zh.wikipedia.org/zh-tw/%E6%88%B4%E5%85%8B%E6%96%AF%E7%89%B9%E6%8B%89%E7%AE%97%E6%B3%95)
+[維基百科。2022/2/27。戴克斯特拉算法。](https://zh.wikipedia.org/zh-tw/%E6%88%B4%E5%85%8B%E6%96%AF%E7%89%B9%E6%8B%89%E7%AE%97%E6%B3%95)
 
-[ [演算法] 最短路徑(Dijkstra演算法)。IT邦幫忙。2022/5/27。](https://ithelp.ithome.com.tw/articles/10209593)
+[IT邦幫忙 -- ramonliao。2018/11/12。[演算法] 最短路徑(Dijkstra演算法)。](https://ithelp.ithome.com.tw/articles/10209593)
