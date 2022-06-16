@@ -27,4 +27,4 @@ Zerojudge.CCHS a255 矩陣乘法
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a255.cpp)
 
 #### 參考資料
-[矩陣快速冪的模板。Cyril_KI的CSDN。2022/6/7。](https://blog.csdn.net/Cyril_KI/article/details/107807833)
+[Cyril_KI CSDN。矩陣快速冪的模板。2020/8/5。](https://blog.csdn.net/Cyril_KI/article/details/107807833)
