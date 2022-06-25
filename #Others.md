@@ -1,0 +1,1 @@
+[Greedy](https://github.com/ed-hsuran/Problem_solution/wiki/Greedy) 貪婪式
