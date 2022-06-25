@@ -1,9 +1,7 @@
 ### 自編資源
 **我的Github:** 
 
-<a href="https://github.com/ed-hsuran/Algorithm/wiki" target="_blank"> 演算法Wiki </a>
-
-[]() --> 大事化小，小事化少
+[演算法Wiki](https://github.com/ed-hsuran/Algorithm/wiki) --> 大事化小，小事化少
 
 --> [題解Hashtag](https://github.com/ed-hsuran/Problem_solution/wiki/%23Algorithm)
 
