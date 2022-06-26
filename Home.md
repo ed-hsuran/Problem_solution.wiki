@@ -17,31 +17,6 @@
 
 有缺漏或看不懂請call我 （dOwOb～～～
 ***
-### 參考資源
-感謝電神們參考資料讓小弟我成長（涕！
-
----下為正文
-
-[R3教學的Hackmd教材](https://hackmd.io/@PuSaff/ryqPRzENq)
-
-學長師傅！！！Orz...太感謝你的開導了，想當年我是個Set當線性容器用的異類...
-
-[蛋餅的競程隨筆](https://omeletwithoutegg.github.io/)
-
-疑似是一名國手，他的拉麵文好羨慕ㄟ....
-
-[WiwiHo的競程筆記](https://cp.wiwiho.me/)
-
-疑似是另一名國手，Codeforce是紅色的...
-
-[Yui Huang 演算法學習筆記](https://yuihuang.com/)
-
-記錄其程式學習日誌，題解、資源多元
-
-[演算法筆記](https://web.ntnu.edu.tw/~algo/)
-
-不只有常見演算法、資料結構，還有滿滿的其他資訊類教材
-***
 ### 題測網站
 
 [TIOJ](https://tioj.ck.tp.edu.tw/)
