@@ -23,7 +23,7 @@ Zerojudge f698 後序運算式
 Zerojudge.CCHS a176 最多色彩帶
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a176)
-[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/176.cpp)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a176.cpp)
 
 Zerojudge.CCHS a186 爬樓梯Stair
 
