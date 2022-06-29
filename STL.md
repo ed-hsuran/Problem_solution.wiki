@@ -43,6 +43,12 @@ Zerojudge.CCHS a186 爬樓梯Stair
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a186)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a186%20ver.1.cpp)
 
+#### Deque
+Zerojudge.CCHS a175 固定長度區間的最大區段差
+
+[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a175)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a175.cpp)
+
 #### Map
 TIOJ 1807 簡單圖判定
 
