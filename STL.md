@@ -25,6 +25,11 @@ Zerojudge.CCHS a176 最多色彩帶
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a176)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a176.cpp)
 
+Zerojudge.CCHS a177 全彩彩帶
+
+[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a177)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a177.cpp)
+
 Zerojudge.CCHS a179 完美彩帶
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a179)
