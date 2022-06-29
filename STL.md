@@ -4,12 +4,9 @@
 代碼檔案集
 [Stack](https://github.com/ed-hsuran/Data_structure/tree/main/Stack)
 ***
-#### 題目
-TIOJ 1807 簡單圖判定
+**題目** _(依主要概念分類 --> 可能不止一種STL)_
 
-[題目](https://tioj.ck.tp.edu.tw/problems/1807)
-[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/TIOJ/1807.cpp)
-
+#### Stack
 Zerojudge a565 p&q的邂逅
 
 [題目](https://zerojudge.tw/ShowProblem?problemid=a565)
@@ -20,6 +17,7 @@ Zerojudge f698 後序運算式
 [題目](https://zerojudge.tw/ShowProblem?problemid=f698)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge/f698.cpp)
 
+#### Queue
 Zerojudge.CCHS a176 最多色彩帶
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a176)
@@ -30,6 +28,11 @@ Zerojudge.CCHS a177 全彩彩帶
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a177)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a177.cpp)
 
+Zerojudge.CCHS a178 最長的相異色彩帶
+
+[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a178)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a178.cpp)
+
 Zerojudge.CCHS a179 完美彩帶
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a179)
@@ -39,6 +42,12 @@ Zerojudge.CCHS a186 爬樓梯Stair
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a186)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a186%20ver.1.cpp)
+
+#### Map
+TIOJ 1807 簡單圖判定
+
+[題目](https://tioj.ck.tp.edu.tw/problems/1807)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/TIOJ/1807.cpp)
 ***
 #### 參考資料
 [hansonyu123。2016/9/7。好用的 C++ 內建資料結構。刊登於建國中學--TIOJ INFOR Online Judge。概論、C++ 技巧以及簡單演算法技巧(5~15)。](https://tioj.ck.tp.edu.tw/uploads/attachment/5/12/1_2.pdf)
