@@ -18,6 +18,11 @@ Zerojudge f698 後序運算式
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge/f698.cpp)
 
 #### Queue
+Zerojudge.CCHS a174 正整數序列之最接近的區間和
+
+[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a174)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a174.cpp)
+
 Zerojudge.CCHS a176 最多色彩帶
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a176)
