@@ -6,6 +6,12 @@
 ***
 **題目** _(依主要概念分類 --> 可能不止一種STL)_
 
+#### Vector
+Zerojudge.CCHS a155 Two-Number problem
+
+[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a155)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a155.cpp)
+
 #### Stack
 Zerojudge a565 p&q的邂逅
 
@@ -53,6 +59,11 @@ Zerojudge.CCHS a175 固定長度區間的最大區段差
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a175)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a175.cpp)
+
+Zerojudge.CCHS a180 X差值範圍內的最大Y差值
+
+[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a180)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a180.cpp)
 
 #### Map
 TIOJ 1807 簡單圖判定
