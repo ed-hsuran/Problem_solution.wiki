@@ -4,6 +4,8 @@
 
 **Hand-Made**
 
+[Binary_Indexed_Tree](https://github.com/ed-hsuran/Problem_solution/wiki/BIT) 樹狀數組
+
 [Segment_Tree](https://github.com/ed-hsuran/Problem_solution/wiki/Segment_Tree) 線段樹
 
 **Policy-Based Data Structure**
