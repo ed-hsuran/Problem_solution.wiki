@@ -12,4 +12,4 @@ Zerojudge b373 車廂重組
 
 ***
 #### 參考資料
-[蛋餅的競程隨筆。2019/12/7。Iterative-SegementTree。](https://omeletwithoutegg.github.io/2019/12/07/Iterative-SegmentTree/)
+[WiwiHo的競程筆記。2021/8/30。樹狀數組。](https://cp.wiwiho.me/fenwick-tree/)
