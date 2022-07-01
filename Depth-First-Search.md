@@ -11,4 +11,4 @@ TIOJ 1084 一筆畫問題
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/TIOJ/1084.cpp)
 ***
 #### 參考資料
-[Yui Huang 演算法學習筆記。2020/6/14。【題解】TIOJ 1084. 一筆畫問題。2020/6/14。](https://yuihuang.com/tioj-1084/)
+[Yui Huang 演算法學習筆記。2020/6/14。【題解】TIOJ 1084. 一筆畫問題。](https://yuihuang.com/tioj-1084/)
