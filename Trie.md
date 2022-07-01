@@ -12,4 +12,4 @@ Zerojudge f462 Shortst Names
 
 ***
 #### 參考資料
-[蛋餅的競程隨筆。2019/12/7。Iterative-SegementTree。](https://omeletwithoutegg.github.io/2019/12/07/Iterative-SegmentTree/)
+[Yui Huang 演算法學習筆記。2020/2/18。【筆記】字典樹 Trie。](https://yuihuang.com/tioj-1084/)
