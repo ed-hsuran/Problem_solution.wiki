@@ -7,10 +7,20 @@
 **題目** _(依主要概念分類 --> 可能不止一種STL)_
 
 #### Vector
-Zerojudge.CCHS a155 Two-Number problem
+Zerojudge 最大和 c295
 
-[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a155)
-[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a155.cpp)
+[題目](https://zerojudge.tw/ShowProblem?problemid=c295)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge/c295.cpp)
+
+Zerojudge 圖書館 f819
+
+[題目](https://zerojudge.tw/ShowProblem?problemid=f819)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge/f819.cpp)
+
+Zerojudge 宴會 h034
+
+[題目](https://zerojudge.tw/ShowProblem?problemid=h034)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge/h034.cpp)
 
 #### Stack
 Zerojudge a565 p&q的邂逅
@@ -70,6 +80,11 @@ Zerojudge.CCHS a114 切割費用
 
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a114)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a114.cpp)
+
+Zerojudge.CCHS a155 Two-Number problem
+
+[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a155)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a155.cpp)
 
 #### Map
 TIOJ 1807 簡單圖判定
