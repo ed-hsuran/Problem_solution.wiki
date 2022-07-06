@@ -65,6 +65,12 @@ Zerojudge.CCHS a180 X差值範圍內的最大Y差值
 [題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a180)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a180.cpp)
 
+#### Set
+Zerojudge.CCHS a114 切割費用
+
+[題目](https://zerojudge.cchs.chc.edu.tw/ShowProblem?problemid=a114)
+[題解](https://github.com/ed-hsuran/Problem_solution/blob/main/Zerojudge.CCHS/a180.cpp)
+
 #### Map
 TIOJ 1807 簡單圖判定
 
