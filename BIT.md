@@ -6,6 +6,7 @@
 ***
 #### 題目
 TIOJ 1080 逆序數對
+
 [題目](https://tioj.ck.tp.edu.tw/problems/1080)
 [題解](https://github.com/ed-hsuran/Problem_solution/blob/main/TIOJ/1080.cpp)
 
